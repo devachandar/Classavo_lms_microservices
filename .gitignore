@@ -1,0 +1,14 @@
+# Keycloak
+keycloak-26.2.5/
+keycloak-26.2.5.zip
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Mac
+.DS_Store
